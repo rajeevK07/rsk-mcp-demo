@@ -1,0 +1,34 @@
+{
+  "name": "rsk-mcp-demo",
+  "version": "1.0.0",
+  "description": "Minimal, OpenZeppelin-secured ERC-20 (AgenticRootstock / ARSK) deployed to Rootstock Testnet, with compile / deploy / on-chain verification scripts.",
+  "type": "commonjs",
+  "scripts": {
+    "compile": "node scripts/compile.js",
+    "deploy": "node scripts/deploy.js",
+    "verify": "node scripts/verify-state.js",
+    "test": "node scripts/verify-state.js"
+  },
+  "keywords": [
+    "rootstock",
+    "rsk",
+    "erc20",
+    "openzeppelin",
+    "solidity",
+    "smart-contracts",
+    "viem",
+    "mcp"
+  ],
+  "author": "rajeevk07",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rajeevK07/rsk-mcp-demo.git"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.2",
+    "dotenv": "^17.4.2",
+    "solc": "^0.8.24",
+    "viem": "^2.48.8"
+  }
+}

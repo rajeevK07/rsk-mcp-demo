@@ -1,0 +1,16 @@
+node_modules/
+artifacts/
+
+.env
+.env.local
+*.key
+my-wallets.json
+password.json
+
+.DS_Store
+.idea/
+.vscode/
+*.log
+npm-debug.log*
+
+CLAUDE.md
